@@ -179,7 +179,7 @@ diffusion-cfg/
 
 Generated samples at `guidance_scale=3.0` after 20 epochs:
 
-> ![alt text](image.png)
+![alt text](image.png)
 
 Tips for best results:
 - Guidance scale `2.5–4.0` gives the best quality/diversity tradeoff
